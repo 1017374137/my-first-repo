@@ -12,7 +12,7 @@
 ## 常用命令
 
 ```bash
-git clone https://github.com/1017374137/-.git
+git clone https://github.com/1017374137/my-first-repo.git
 git add .
 git commit -m "update"
 git push
